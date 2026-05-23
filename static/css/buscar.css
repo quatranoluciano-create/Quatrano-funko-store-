@@ -1,0 +1,13 @@
+/* ── BUSCADOR ── */
+.buscador-cabecera { padding: 3rem 2rem 1rem; }
+.buscador-cabecera__titulo { font-family: var(--fuente-titulo); font-size: 2.5rem; margin-bottom: 1rem; }
+.buscador-cabecera__formulario { display: flex; gap: 1rem; max-width: 600px; }
+.buscador-cabecera__input { flex: 1; background: var(--tarjeta-fondo); border: 1px solid var(--tarjeta-borde); border-radius: 99px; color: var(--texto); font-family: var(--fuente-cuerpo); font-size: 1rem; padding: 0.85rem 1.5rem; outline: none; }
+.buscador-cabecera__input:focus { border-color: var(--rosa); }
+.buscador-cabecera__input::placeholder { color: var(--texto-suave); }
+.buscador-resultados { padding: 1rem 2rem 3rem; }
+.buscador-resultados__info { color: var(--texto-suave); font-size: 0.9rem; margin-bottom: 1.5rem; }
+.buscador-resultados__info span { color: var(--rosa); font-weight: 700; }
+.buscador-vacio { text-align: center; padding: 4rem 2rem; color: var(--texto-suave); }
+.buscador-vacio__emoji { font-size: 4rem; margin-bottom: 1rem; }
+.buscador-vacio__titulo { font-family: var(--fuente-titulo); font-size: 2rem; color: var(--texto); margin-bottom: 0.5rem; }

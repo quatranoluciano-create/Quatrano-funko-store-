@@ -1,0 +1,12 @@
+/* ── ARTISTAS ── */
+.artistas-cabecera { padding: 3rem 2rem 1rem; }
+.artistas-cabecera__titulo { font-family: var(--fuente-titulo); font-size: 3rem; margin-bottom: 0.5rem; }
+.artistas-cabecera__subtitulo { color: var(--texto-suave); font-size: 1rem; }
+.grilla-artistas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; padding: 2rem; }
+.tarjeta-artista { background: var(--tarjeta-fondo); border: 1px solid var(--tarjeta-borde); border-radius: var(--radio); overflow: hidden; cursor: pointer; transition: transform .2s, border-color .2s; }
+.tarjeta-artista:hover { transform: translateY(-4px); border-color: var(--rosa); }
+.tarjeta-artista__imagen { width: 100%; aspect-ratio: 1/1; object-fit: cover; background: linear-gradient(135deg, #1a1a2e, #22223a); display: flex; align-items: center; justify-content: center; font-size: 5rem; }
+.tarjeta-artista__cuerpo { padding: 1rem; }
+.tarjeta-artista__nombre { font-family: var(--fuente-titulo); font-size: 1.4rem; }
+.tarjeta-artista__genero { color: var(--texto-suave); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; margin-top: 0.2rem; }
+.tarjeta-artista__cantidad { color: var(--rosa); font-size: 0.85rem; font-weight: 700; margin-top: 0.5rem; }

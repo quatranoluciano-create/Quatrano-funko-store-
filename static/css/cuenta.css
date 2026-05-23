@@ -1,0 +1,9 @@
+/* ── CUENTA ── */
+.cuenta-contenedor { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 900px; margin: 0 auto; padding: 3rem 2rem; }
+.cuenta-formulario { background: var(--tarjeta-fondo); border: 1px solid var(--tarjeta-borde); border-radius: var(--radio); padding: 2rem; }
+.cuenta-formulario__titulo { font-family: var(--fuente-titulo); font-size: 2rem; margin-bottom: 1.5rem; }
+.campo { margin-bottom: 1.2rem; }
+.campo__etiqueta { display: block; font-size: 0.85rem; font-weight: 700; color: var(--texto-suave); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.4rem; }
+.campo__input { width: 100%; background: var(--bg3); border: 1px solid var(--tarjeta-borde); border-radius: 8px; color: var(--texto); font-family: var(--fuente-cuerpo); font-size: 0.95rem; padding: 0.75rem 1rem; outline: none; }
+.campo__input:focus { border-color: var(--rosa); }
+.cuenta-formulario__separador { text-align: center; color: var(--texto-suave); font-size: 0.85rem; margin: 1rem 0; }

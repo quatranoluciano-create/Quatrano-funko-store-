@@ -1,0 +1,12 @@
+/* ── OFERTAS ── */
+.ofertas-cabecera { padding: 3rem 2rem 1rem; }
+.ofertas-cabecera__titulo { font-family: var(--fuente-titulo); font-size: 3rem; margin-bottom: 0.5rem; }
+.ofertas-cabecera__subtitulo { color: var(--texto-suave); font-size: 1rem; }
+.ofertas-banner { margin: 1rem 2rem; background: linear-gradient(135deg, #1a0030, #3d0060); border: 1px solid #5500aa; border-radius: var(--radio); padding: 2rem 3rem; display: flex; align-items: center; justify-content: space-between; }
+.ofertas-banner__texto { font-family: var(--fuente-titulo); font-size: 3rem; line-height: 1; }
+.ofertas-banner__texto span { color: var(--amarillo); }
+.ofertas-banner__subtexto { color: var(--texto-suave); margin-top: 0.5rem; }
+.ofertas-banner__emoji { font-size: 5rem; }
+.etiqueta-oferta { position: absolute; top: 0.7rem; left: 0.7rem; background: var(--amarillo); color: #111; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; padding: 0.25rem 0.6rem; border-radius: 99px; }
+.precio-original { color: var(--texto-suave); font-size: 0.85rem; text-decoration: line-through; }
+.precio-oferta { color: var(--amarillo); font-weight: 700; font-size: 1rem; }

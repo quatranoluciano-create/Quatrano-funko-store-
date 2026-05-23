@@ -1,0 +1,14 @@
+/* ── AYUDA ── */
+.ayuda-cabecera { padding: 3rem 2rem 1rem; }
+.ayuda-cabecera__titulo { font-family: var(--fuente-titulo); font-size: 3rem; margin-bottom: 0.5rem; }
+.ayuda-cabecera__subtitulo { color: var(--texto-suave); font-size: 1rem; }
+.grilla-ayuda { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; padding: 2rem; }
+.tarjeta-ayuda { background: var(--tarjeta-fondo); border: 1px solid var(--tarjeta-borde); border-radius: var(--radio); padding: 1.5rem; transition: border-color .2s; }
+.tarjeta-ayuda:hover { border-color: var(--rosa); }
+.tarjeta-ayuda__icono { font-size: 2.5rem; margin-bottom: 1rem; }
+.tarjeta-ayuda__titulo { font-family: var(--fuente-titulo); font-size: 1.3rem; margin-bottom: 0.5rem; }
+.tarjeta-ayuda__descripcion { color: var(--texto-suave); font-size: 0.9rem; line-height: 1.5; }
+.preguntas { padding: 0 2rem 3rem; max-width: 800px; }
+.pregunta { border-bottom: 1px solid var(--tarjeta-borde); padding: 1.2rem 0; }
+.pregunta__titulo { font-weight: 700; font-size: 1rem; margin-bottom: 0.5rem; }
+.pregunta__respuesta { color: var(--texto-suave); font-size: 0.9rem; line-height: 1.6; }

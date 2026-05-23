@@ -1,0 +1,7 @@
+/* ── PRIVACIDAD ── */
+.privacidad-contenido { max-width: 800px; margin: 0 auto; padding: 3rem 2rem; }
+.privacidad-contenido__titulo { font-family: var(--fuente-titulo); font-size: 3rem; margin-bottom: 0.5rem; }
+.privacidad-contenido__fecha { color: var(--texto-suave); font-size: 0.9rem; margin-bottom: 2rem; }
+.privacidad-contenido__seccion { margin-bottom: 2rem; }
+.privacidad-contenido__subtitulo { font-family: var(--fuente-titulo); font-size: 1.5rem; color: var(--rosa); margin-bottom: 0.8rem; }
+.privacidad-contenido__texto { color: var(--texto-suave); font-size: 0.95rem; line-height: 1.8; }

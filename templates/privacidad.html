@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacidad – Pop Stage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{% static 'css/estilos.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/privacidad.css' %}" />
+  <link rel="stylesheet" href="{% static 'css/responsive.css' %}" />
+</head>
+<body>
+
+<nav class="barra-nav">
+  <a href="{% url 'home' %}" class="barra-nav__logo">POP<span>STAGE</span></a>
+  <div class="barra-nav__menu">
+    <a href="{% url 'home' %}">Inicio</a>
+    <a href="{% url 'tienda' %}">Tienda</a>
+    <a href="{% url 'artistas' %}">Artistas</a>
+    <a href="{% url 'colecciones' %}">Colecciones</a>
+    <a href="{% url 'ofertas' %}">Ofertas</a>
+    <a href="{% url 'blog' %}">Blog</a>
+  </div>
+  <form class="barra-nav__buscador" method="get" action="{% url 'buscar' %}">
+    <svg viewBox="0 0 24 24

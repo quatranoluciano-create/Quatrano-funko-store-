@@ -1,0 +1,12 @@
+/* ── DETALLE PRODUCTO ── */
+.detalle-contenedor { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; padding: 3rem 2rem; }
+.detalle-imagen { background: var(--tarjeta-fondo); border: 1px solid var(--tarjeta-borde); border-radius: var(--radio); display: flex; align-items: center; justify-content: center; padding: 2rem; aspect-ratio: 1/1; }
+.detalle-imagen img { max-height: 400px; object-fit: contain; }
+.detalle-imagen__emoji { font-size: 8rem; }
+.detalle-info__insignia { display: inline-block; background: var(--rosa); color: #fff; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; padding: 0.3rem 0.8rem; border-radius: 99px; margin-bottom: 1rem; }
+.detalle-info__nombre { font-family: var(--fuente-titulo); font-size: 3rem; line-height: 1; margin-bottom: 0.5rem; }
+.detalle-info__subtitulo { color: var(--texto-suave); font-size: 1rem; margin-bottom: 1.5rem; }
+.detalle-info__precio { font-size: 2.5rem; font-weight: 700; color: var(--amarillo); margin-bottom: 0.5rem; }
+.detalle-info__stock { color: var(--texto-suave); font-size: 0.85rem; margin-bottom: 2rem; }
+.detalle-info__stock span { color: #00c878; font-weight: 700; }
+.detalle-info__acciones { display: flex; gap: 1rem; align-items: center; }
